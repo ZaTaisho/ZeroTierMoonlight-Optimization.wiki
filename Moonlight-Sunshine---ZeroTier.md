@@ -1,4 +1,3 @@
-# Moonlight/Sunshine + ZeroTier
 A guide to setting up Sunshine/Moonlight, ZeroTier-One, and Miscellaneous modifications to Windows for the best possible game-streaming session.
 
 
