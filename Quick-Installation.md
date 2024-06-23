@@ -1,0 +1,1 @@
+Skip the lengthy tutorial and just tell me the steps to install
